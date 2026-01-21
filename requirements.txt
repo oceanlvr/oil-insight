@@ -1,0 +1,10 @@
+pandas==2.3.3
+seaborn
+plotly
+python-dotenv
+Requests==2.32.5
+SQLAlchemy==2.0.45
+psycopg2-binary
+matplotlib
+yfinance
+fredapi
